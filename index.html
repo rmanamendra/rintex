@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3D Battle Arena</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="hud">
+
+        <div class="top">
+
+            <div>
+                ❤️ Health:
+                <span id="health">100</span>
+            </div>
+
+            <div>
+                🏆 Kills:
+                <span id="kills">0</span>
+            </div>
+
+        </div>
+
+        <div id="weapon">
+            🔪 Knife
+        </div>
+
+        <div id="crosshair">
+            +
+        </div>
+
+        <div id="instructions">
+
+            <b>W A S D</b> Move
+            &nbsp; | &nbsp;
+
+            <b>Mouse</b> Look
+            &nbsp; | &nbsp;
+
+            <b>Left Click</b> Attack/Shoot
+            &nbsp; | &nbsp;
+
+            <b>1</b> Knife
+            <b>2</b> Pistol
+            <b>3</b> Rifle
+
+        </div>
+
+    </div>
+
+
+    <div id="game-over">
+
+        <h1>GAME OVER</h1>
+
+        <p>
+            Kills:
+            <span id="final-kills">0</span>
+        </p>
+
+        <button onclick="restartGame()">
+            PLAY AGAIN
+        </button>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
